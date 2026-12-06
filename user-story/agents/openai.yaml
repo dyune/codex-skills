@@ -1,0 +1,3 @@
+interface:
+  display_name: "User Story"
+  short_description: "Draft user stories with testable acceptance criteria"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "BDD Tests"
+  short_description: "Turn story criteria into executable tests that fit the repo"
